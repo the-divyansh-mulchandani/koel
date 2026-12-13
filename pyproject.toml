@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "koel-backend"
 version = "1.0.0"
-description = "Koel - Twitter/X Clone Backend"
+description = "Koel - Gaming Community Platform Backend"
 authors = [
     { name = "Divyansh Mulchandani", email = "divyansh.mulchandani@example.com" }
 ]

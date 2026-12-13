@@ -1,11 +1,10 @@
-# Koel - Twitter/X Clone
+# Koel - Gaming Community Platform
 
-A minimal, modular, and extendable full-stack micro-blogging platform built with Django (Python) and Flutter.
+A minimal, modular, and extendable full-stack gaming community platform built with Django (Python).
 
 ## Architecture
 
 - **Backend**: Django MVC architecture with 4 apps (`core`, `accounts`, `social`, `agents`)
-- **Frontend**: Flutter Web/Mobile application
 - **AI Backend**: Ollama for agent-powered features
 - **Infrastructure**: Redis, Apache Kafka, Docker Compose
 
@@ -18,15 +17,27 @@ A minimal, modular, and extendable full-stack micro-blogging platform built with
 - OTP verification with SMTP fallback (`012345`)
 - Helmet-equivalent security headers
 
-### Social Features
-- Posts, threads/replies, likes, reposts, bookmarks
+### Gaming Community Features
+- Game posts, threads/replies, likes, reposts, bookmarks
 - User profiles and follow system
-- Notifications
+- Real-time notifications for game events
 - Admin dashboard for moderation
+- Game-specific content filtering (ESRB ratings)
+- Tournament announcements and event management
 
 ### Agents (Ollama-Powered)
 - Postman: Voice/Chat Customer Support Agent
 - Mail Guard: Spam & Flooding Inspector
+
+## Gaming Niche Features
+
+Koel is wrapped around a gaming community niche with the following features:
+
+- Game-specific posts and discussions about video games
+- User profiles optimized for gamers (game stats, favorite titles)
+- Real-time notifications for game-related events
+- Content filtering by ESRB ratings
+- Tournament announcements and event management
 
 ## Getting Started
 
@@ -47,22 +58,19 @@ chmod +x generate-ssl.sh && ./generate-ssl.sh
 # Run backend tests
 python manage.py test
 
-# Build and run Flutter app
-flutter pub get
-flutter run -d chrome
+# Run the gaming community platform
+python manage.py runserver
 ```
 
 ## Project Structure
 
 ```
 koel/
-├── core/                    # Django core app
+├── core/                    # Django core app (settings, middleware)
 ├── accounts/                # Authentication & Authorization
-├── social/                 # Social features (posts, profiles)
-├── agents/                 # Ollama-powered agents
-└── lib/                     # Flutter application
-    └── features/           # Feature folders
-```
+├── social/                 # Gaming community features (posts, profiles)
+├── agents/                 # Ollama-powered gaming agents
+└── logs/                    # Application logs
 
 ## License
 
