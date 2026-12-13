@@ -1,0 +1,10 @@
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+drf-spectacular>=0.27.0
+django-cors-headers>=4.3.0
+django-helmet>=2.5.0
+redis>=5.0.0
+kafka-python>=2.0.2
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+gunicorn>=21.0.0
