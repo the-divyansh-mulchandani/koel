@@ -1,0 +1,13 @@
+# Koel Code Owners
+
+## Backend (Python/Django)
+*.py @divyansh.mulchandani@Divyanshs-MacBook-Neo
+
+## Frontend (Flutter)
+lib/**/*.dart @divyansh.mulchandani@Divyanshs-MacBook-Neo
+
+## Configuration
+.env, .env.example @divyansh.mulchandani@Divyanshs-MacBook-Neo
+
+## Documentation
+README.md, CONTRIBUTING.md, LICENSE @divyansh.mulchandani@Divyanshs-MacBook-Neo
